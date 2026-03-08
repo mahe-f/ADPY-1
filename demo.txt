@@ -1,0 +1,2 @@
+ File in write mode....Hi! I am Mahe, I am computer engineer. 
+ File in append mode....Hi! I am ASH. I am 10 year old
